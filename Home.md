@@ -1,1 +1,1 @@
-Welcome to the laravel wiki!
+Welcome to the Lucid with Laravel wiki!
